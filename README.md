@@ -11,7 +11,7 @@ Proxy-related config repo for the phone (Shadowrocket + Loon), plus Tailscale DE
 | `ApexFlow.conf` | Shadowrocket phone config (current) | Pages (config's own `update-url`) — in-app「更新配置」 |
 | `ApexFlow-Loon.conf` | Loon phone config (current, ≥3.5.4 for the Tailscale node type) | Pages — import once, in-app「更新」later |
 | `ApexFlow_backup` | Previous Shadowrocket config (v7), emergency rollback | — |
-| `{{TERM_b4cqz2lbz}}-derp-direct.list` / `.yaml` | Tailscale DERP server IP direct rules, referenced via `RULE-SET` | jsDelivr |
+| `tailscale-derp-direct.list` / `.yaml` | Tailscale DERP server IP direct rules, referenced via `RULE-SET` | jsDelivr |
 | `vendor/` | Mirrors of third-party assets (Sub-Store parser, iRingo WeatherKit) so Loon can fetch them reliably from mainland networks | Pages |
 
 ## Usage
@@ -22,6 +22,6 @@ Proxy-related config repo for the phone (Shadowrocket + Loon), plus Tailscale DE
 
 ## Notes
 
-- `{{TERM_b4cqz2lbz}}-derp-direct.list` is regenerated weekly from the live DERPMap by a script on the home server (DERP IPs rotate; a static list goes stale). Manual edits get overwritten.
+- `tailscale-derp-direct.list` is regenerated weekly from the live DERPMap by a script on the home server (DERP IPs rotate; a static list goes stale). Manual edits get overwritten.
 - `vendor/` files are unmodified third-party releases except for URL rewrites inside `iRingo.WeatherKit.lpx` (script-path → local mirrors). Re-download + re-apply on upstream updates.
 - Split from the private `SR_Conf` repo on 2026-11-02; SR_Conf keeps mihomo/host config templates and mirrors.
